@@ -1,0 +1,19 @@
+{
+  "name": "BullsEye_merged",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "start:ml": "uvicorn ml_service.app:app --reload --port 8000",
+    "start:all": "concurrently \"npm run start:ml\" \"npm run start\""
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "mysql2": "^3.2.0",
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
